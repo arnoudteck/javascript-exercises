@@ -1,11 +1,15 @@
-const repeatString = function (string, num) {
+const repeatString = function(string, number) {
     const array = [];
 
-    for(let i = 1; i <= Math.floor(num); i++) {
-        array.push(string);
-    }
+    if(number >= 0) {
+        for(let i = 1; i <= Math.floor(number); i++) {
+            array.push(string);
+        }
 
-    return array.join("");
+        return array.join("");
+    } else {
+        return ("ERROR");
+    }
 };
 
 // Do not edit below this line
