@@ -4,12 +4,12 @@ const removeFromArray = function(array, ...removeTheseElements) {
 
         const amountToRemove = array
         .filter(
-            element => (element == removeThisElement)
+            element => (element === removeThisElement)
         )
         .length;
 
         for(let i = 0; i < amountToRemove; i++) {
-            
+
             const index = array.indexOf(removeThisElement);
 
             array.splice(index, 1);
