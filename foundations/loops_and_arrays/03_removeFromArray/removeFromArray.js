@@ -18,5 +18,10 @@ const removeFromArray = function(array, ...removeTheseElements) {
     return array;
 };
 
+//OR
+//const removeFromArray = function(array, ...removeTheseElements) {
+//  return array.filter(element => !removeTheseElements.includes(element));
+//}
+
 // Do not edit below this line
 module.exports = removeFromArray;
